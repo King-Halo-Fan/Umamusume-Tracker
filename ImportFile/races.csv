@@ -109,6 +109,11 @@ Queen Sho,G3,"Classic,Senior",Early Dec,Dirt,Mile
 Arima Kinen,G1,"Classic,Senior",Late Dec,Turf,Long
 Tokyo Daishoten,G1,"Classic,Senior",Late Dec,Dirt,Medium
 Hanshin Cup,G2,"Classic,Senior",Late Dec,Turf,Sprint
+WBC - Sprint,EX,Classic,Late Dec,Turf,Sprint
+WBC - Mile,EX,Classic,Late Dec,Turf,Mile
+WBC - Classic,EX,Classic,Late Dec,Turf,Medium
+WBC - Long,EX,Classic,Late Dec,Turf,Long
+WBC - Dirt,EX,Classic,Late Dec,Dirt,Medium
 Nikkei Shinshun Hai,G2,Senior,Early Jan,Turf,Medium
 Kyoto Kimpai,G3,Senior,Early Jan,Turf,Mile
 Nakayama Kimpai,G3,Senior,Early Jan,Turf,Medium
@@ -161,3 +166,13 @@ TS Climax - Mile,EX,Senior,Early Jan,Turf,Mile
 TS Climax - Medium,EX,Senior,Early Jan,Turf,Medium
 TS Climax - Long,EX,Senior,Early Jan,Turf,Long
 TS Climax - Dirt,EX,Senior,Early Jan,Dirt,Medium
+SWBC - Sprint,EX,Senior,Early Jan,Turf,Sprint
+SWBC - Mile,EX,Senior,Early Jan,Turf,Mile
+SWBC - Classic,EX,Senior,Early Jan,Turf,Medium
+SWBC - Long,EX,Senior,Early Jan,Turf,Long
+SWBC - Dirt,EX,Senior,Early Jan,Dirt,Medium
+Grandmasters - Sprint,EX,Senior,Early Jan,Turf,Sprint
+Grandmasters - Mile,EX,Senior,Early Jan,Turf,Mile
+Grandmasters - Classic,EX,Senior,Early Jan,Turf,Medium
+Grandmasters - Long,EX,Senior,Early Jan,Turf,Long
+Grandmasters - Dirt,EX,Senior,Early Jan,Dirt,Medium
